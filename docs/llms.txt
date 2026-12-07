@@ -1,0 +1,15 @@
+# fair-resume-screen
+
+> An offline helper for recruiters: shows, requirement by requirement, what a CV visibly says. Blind mode, hidden-text flags, four-fifths ratio. It never scores or rejects people.
+
+Made by Vlad Yasinski for CV Steps (https://cvsteps.com), a service that writes a CV only from a person's own answers.
+Licence: MIT (code), CC BY 4.0 (docs). Not a prediction of any hiring outcome.
+
+## Docs
+- [README](https://github.com/cvsteps/fair-resume-screen#readme): what it does and how to run it
+- [Landing page](https://cvsteps.github.io/fair-resume-screen/): demo, FAQ
+- [CV Steps](https://cvsteps.com): the product this was built beside
+
+## Optional
+- [Author on LinkedIn](https://www.linkedin.com/in/vlad-yasinski-ua5er/)
+- [Author on Telegram](https://t.me/ua5er)
